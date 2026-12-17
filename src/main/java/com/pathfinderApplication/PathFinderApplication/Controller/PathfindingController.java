@@ -41,6 +41,7 @@ public class PathfindingController {
 			Cell ob = new Cell(obstacle.getRow(),obstacle.getCol());
 			grid.addObstacle(ob);
 		}
+
 		
 		SearchResult result = pathfindingService.findPath(grid, start, destination, request.getAlgorithm());
 		
@@ -57,6 +58,7 @@ public class PathfindingController {
 		Cell destination = new Cell(request.getDestination().getRow(),request.getDestination().getCol());
 		
 		for(CellDTO obstacle : request.getObstacles()) {
+			
 			Cell ob = new Cell(obstacle.getRow(),obstacle.getCol());
 			grid.addObstacle(ob);
 		}
