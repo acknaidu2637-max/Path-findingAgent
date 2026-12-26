@@ -1,0 +1,33 @@
+.cell {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: white;
+    font-size: 14px;
+    user-select: none;
+}
+
+.cell:hover{
+    border-color: #2563eb;
+}
+
+.start-cell{
+    background-color: #3b82f6;
+}
+
+.destination-cell{
+    background-color: #ef4444;
+}
+
+.obstacle-cell{
+    background-color: #1f2937;
+}
+
+.path-cell{
+    background-color: #22c55e;
+}
